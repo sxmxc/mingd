@@ -16,12 +16,12 @@
     "@mingd/build-config": "*",
     "@supabase/supabase-js": "^2.118.0",
     "bullmq": "^6.7.15",
-    "ioredis": "^6.1.1",
+    "ioredis": "^6.2.0",
     "@mingd/worker-protocol": "*"
   },
   "devDependencies": {
-    "@types/node": "^24.19.4",
-    "tsx": "^4.20.6",
+    "@types/node": "^24.19.5",
+    "tsx": "^4.23.16",
     "typescript": "^5.9.3"
   }
 }
